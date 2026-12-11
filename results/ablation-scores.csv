@@ -1,0 +1,30 @@
+comparison,configuration,mean_development_wrmsse
+Early encoder and output,"Encoder, 1 head · direct Poisson",1.1095997672678783
+Early encoder and output,"Encoder, 2 heads · direct Poisson",1.0294702232101145
+Early encoder and output,"Encoder, 1 head · six classes",0.8411404919920502
+Early encoder and output,"Encoder, 2 heads · six classes",0.8588767643748876
+Early encoder and output,"Teaching encoder, 2 heads · simpler calendar representation",0.9424618902686679
+"Encoder-only, decoder-only and encoder–decoder",Encoder-only · direct,0.8588767643748876
+"Encoder-only, decoder-only and encoder–decoder",Decoder-only · direct,0.8495340965151115
+"Encoder-only, decoder-only and encoder–decoder","Encoder–decoder · direct, cross-attention",0.8436036192267287
+"Encoder-only, decoder-only and encoder–decoder",Decoder-only · feedback,1.051050419492159
+"Encoder-only, decoder-only and encoder–decoder",Encoder–decoder · feedback,1.6321797108649874
+Visibility of the forecast calendar,Causal date self-attention,0.8436036192267288
+Visibility of the forecast calendar,Full date self-attention,0.8423403427144879
+Count output and training loss,Six classes + historical 5+ quantity,0.8423403427144879
+Count output and training loss,Wider bins + historical within-bin quantity,0.820272510728241
+Count output and training loss,Direct regression · squared error,1.2137020590387801
+Count output and training loss,"Direct regression · Tweedie, power 1.5",1.0105026587516408
+Count output and training loss,Six classes + learned 5+ quantity,0.8062409400776755
+Count output and training loss,Exact 0–19 + learned 20+ quantity,0.8798666609785449
+Supervision of the 5+ amount,Remove conditional Poisson · keep unsupervised amount,1.5545950851822052
+Supervision of the 5+ amount,Remove conditional Poisson · substitute training-only historical amount,0.8423403932701166
+Supervision of the 5+ amount,Cross-entropy + conditional Poisson · learn the amount,0.8062399668713826
+Attention heads at fixed width,Two heads × width 16,0.8062409400776755
+Attention heads at fixed width,Four heads × width 8,0.8611838795368298
+History tokenization,52 tokens · seven consecutive days,0.8062399668713826
+History tokenization,91 tokens · four matching weekdays,0.8455140743918435
+History tokenization,364 tokens · individual days,0.8904873478033147
+Exploratory weekday rule,Smoothed weekday probabilities alone,1.5909826173192907
+Exploratory weekday rule,Encoder–decoder + fixed weekday weights,0.8054416922227232
+Exploratory weekday rule,Encoder–decoder + learned weekday weights,0.8441881984598016
